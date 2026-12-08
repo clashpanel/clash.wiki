@@ -8,7 +8,7 @@ Welcome to the clash wiki!
 | --- | --- |  --- |
 | [Clash Verge Rev](https://github.com/clashpanel/clash/wiki/clash_verge_rev) | Windows、macOS、Linux | [GitHub Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest) |
 | [FlClash](https://github.com/clashpanel/clash/wiki/flclash) | Android、Windows、macOS、Linux |  [GitHub Releases](https://github.com/concord-net/FlClash/releases/latest) |
-| [Clash Meta for Android](https://github.com/clashpanel/clash/wiki/clash_meta_for_android) |  [GitHub Releases](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest) · [F-Droid](https://f-droid.org/packages/com.github.metacubex.clash.meta/) |
+| [Clash Meta for Android](https://github.com/clashpanel/clash/wiki/clash_meta_for_android) |Android|  [GitHub Releases](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest) |
 
 ## 已停更的客户端
 

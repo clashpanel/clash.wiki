@@ -4,11 +4,11 @@ Welcome to the clash wiki!
 
 ## 正在维护的客户端
 
-| 客户端教程 | 平台 | 教程内容 | 官方下载 |
+| 客户端教程 | 平台 | 官方下载 |
 | --- | --- | --- | --- |
-| [Clash Verge Rev](https://github.com/clashpanel/clash/wiki/clash_verge_rev) | Windows、macOS、Linux | 桌面安装、订阅导入、系统代理与 TUN | [GitHub Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest) |
-| [FlClash](https://github.com/clashpanel/clash/wiki/flclash) | Android、Windows、macOS、Linux | 各平台安装、分流启动、备份和恢复 | [GitHub Releases](https://github.com/concord-net/FlClash/releases/latest) |
-| [Clash Meta for Android](https://github.com/clashpanel/clash/wiki/clash_meta_for_android) | Android | APK 选择、链接和二维码导入、VPN 排查 | [GitHub Releases](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest) · [F-Droid](https://f-droid.org/packages/com.github.metacubex.clash.meta/) |
+| [Clash Verge Rev](https://github.com/clashpanel/clash/wiki/clash_verge_rev) | Windows、macOS、Linux | [GitHub Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest) |
+| [FlClash](https://github.com/clashpanel/clash/wiki/flclash) | Android、Windows、macOS、Linux |  [GitHub Releases](https://github.com/concord-net/FlClash/releases/latest) |
+| [Clash Meta for Android](https://github.com/clashpanel/clash/wiki/clash_meta_for_android) |  [GitHub Releases](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest) · [F-Droid](https://f-droid.org/packages/com.github.metacubex.clash.meta/) |
 
 ## 已停更的客户端
 

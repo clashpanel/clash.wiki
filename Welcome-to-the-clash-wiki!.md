@@ -1,4 +1,4 @@
-Welcome to the clash wiki!
+
 
 这里汇总 Clash 客户端的中文教程，涵盖安装、导入配置、启停代理和常见问题。首次使用时，按设备选择下方仍在维护的客户端，并准备已有的 Clash 或 Mihomo 订阅链接，或本地 YAML 配置文件。
 

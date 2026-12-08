@@ -6,9 +6,9 @@
 
 | 客户端教程 | 平台 | 官方下载 |
 | --- | --- |  --- |
-| [Clash Verge Rev](https://github.com/clashpanel/clash/wiki/clash_verge_rev) | Windows、macOS、Linux | [GitHub Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest) |
+| [Clash Verge Rev](https://github.com/clashpanel/clash/wiki/clash-verge-rev) | Windows、macOS、Linux | [GitHub Releases](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest) |
 | [FlClash](https://github.com/clashpanel/clash/wiki/flclash) | Android、Windows、macOS、Linux |  [GitHub Releases](https://github.com/concord-net/FlClash/releases/latest) |
-| [Clash Meta for Android](https://github.com/clashpanel/clash/wiki/clash_meta_for_android) |Android|  [GitHub Releases](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest) |
+| [Clash Meta for Android](https://github.com/clashpanel/clash/wiki/clash-meta-for-android) |Android|  [GitHub Releases](https://github.com/MetaCubeX/ClashMetaForAndroid/releases/latest) |
 
 ## 已停更的客户端
 
@@ -16,6 +16,6 @@
 
 | 客户端教程 | 教程适用平台 | 迁移选项 |
 | --- | --- | --- |
-| [Clash for Windows](https://github.com/clashpanel/clash/wiki/clash_for_windows) | Windows | Clash Verge Rev |
-| [Clash for Android](https://github.com/clashpanel/clash/wiki/clash_for_android) | Android | Clash Meta for Android |
+| [Clash for Windows](https://github.com/clashpanel/clash/wiki/clash-for-windows) | Windows | Clash Verge Rev |
+| [Clash for Android](https://github.com/clashpanel/clash/wiki/clash-for-android) | Android | Clash Meta for Android |
 | [ClashX](https://github.com/clashpanel/clash/wiki/clashx) | macOS | Clash Verge Rev |
